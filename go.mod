@@ -4,6 +4,7 @@ go 1.25.5
 
 require (
 	github.com/google/uuid v1.6.0
+	github.com/mattn/go-sqlite3 v1.14.44
 	google.golang.org/grpc v1.80.0
 	google.golang.org/protobuf v1.36.11
 )
