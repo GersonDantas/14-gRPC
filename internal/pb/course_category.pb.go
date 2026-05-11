@@ -367,10 +367,11 @@ const file_proto_course_category_proto_rawDesc = "" +
 	"\x12GetCategoryRequest\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\"?\n" +
 	"\x13GetCategoryResponse\x12(\n" +
-	"\bcategory\x18\x01 \x01(\v2\f.pb.CategoryR\bcategory2\x8a\x02\n" +
+	"\bcategory\x18\x01 \x01(\v2\f.pb.CategoryR\bcategory2\xde\x02\n" +
 	"\x0fCategoryService\x12;\n" +
 	"\x0eCreateCategory\x12\x19.pb.CreateCategoryRequest\x1a\f.pb.Category\"\x00\x12G\n" +
-	"\x14CreateCategoryStream\x12\x19.pb.CreateCategoryRequest\x1a\x10.pb.CategoryList\"\x00(\x01\x12/\n" +
+	"\x14CreateCategoryStream\x12\x19.pb.CreateCategoryRequest\x1a\x10.pb.CategoryList\"\x00(\x01\x12R\n" +
+	"!CreateCategoryBidirectionalStream\x12\x19.pb.CreateCategoryRequest\x1a\f.pb.Category\"\x00(\x010\x01\x12/\n" +
 	"\x0eListCategories\x12\t.pb.Blanc\x1a\x10.pb.CategoryList\"\x00\x12@\n" +
 	"\vGetCategory\x12\x16.pb.GetCategoryRequest\x1a\x17.pb.GetCategoryResponse\"\x00B\rZ\vinternal/pbb\x06proto3"
 
@@ -402,14 +403,16 @@ var file_proto_course_category_proto_depIdxs = []int32{
 	1, // 2: pb.GetCategoryResponse.category:type_name -> pb.Category
 	2, // 3: pb.CategoryService.CreateCategory:input_type -> pb.CreateCategoryRequest
 	2, // 4: pb.CategoryService.CreateCategoryStream:input_type -> pb.CreateCategoryRequest
-	0, // 5: pb.CategoryService.ListCategories:input_type -> pb.Blanc
-	5, // 6: pb.CategoryService.GetCategory:input_type -> pb.GetCategoryRequest
-	1, // 7: pb.CategoryService.CreateCategory:output_type -> pb.Category
-	3, // 8: pb.CategoryService.CreateCategoryStream:output_type -> pb.CategoryList
-	3, // 9: pb.CategoryService.ListCategories:output_type -> pb.CategoryList
-	6, // 10: pb.CategoryService.GetCategory:output_type -> pb.GetCategoryResponse
-	7, // [7:11] is the sub-list for method output_type
-	3, // [3:7] is the sub-list for method input_type
+	2, // 5: pb.CategoryService.CreateCategoryBidirectionalStream:input_type -> pb.CreateCategoryRequest
+	0, // 6: pb.CategoryService.ListCategories:input_type -> pb.Blanc
+	5, // 7: pb.CategoryService.GetCategory:input_type -> pb.GetCategoryRequest
+	1, // 8: pb.CategoryService.CreateCategory:output_type -> pb.Category
+	3, // 9: pb.CategoryService.CreateCategoryStream:output_type -> pb.CategoryList
+	1, // 10: pb.CategoryService.CreateCategoryBidirectionalStream:output_type -> pb.Category
+	3, // 11: pb.CategoryService.ListCategories:output_type -> pb.CategoryList
+	6, // 12: pb.CategoryService.GetCategory:output_type -> pb.GetCategoryResponse
+	8, // [8:13] is the sub-list for method output_type
+	3, // [3:8] is the sub-list for method input_type
 	3, // [3:3] is the sub-list for extension type_name
 	3, // [3:3] is the sub-list for extension extendee
 	0, // [0:3] is the sub-list for field type_name
